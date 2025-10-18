@@ -1,0 +1,97 @@
+{
+  "name": "pert4",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "pert4-mgmt",
+        "bridge": "br-b2edae4c3ee5",
+        "ipv4-subnet": "10.10.10.0/24",
+        "ipv4-gw": "10.10.10.1",
+        "external-access": true
+      }
+    }
+  },
+  "ssh-pub-keys": ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL44J9O8a7VMKq4lVvI3GEEtdKhAL3S3AT7qD7qA3TdH","ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCMOszvkmgtx8L69SFyZADPstiBZrrP1p7ktz02UjwjB7nB8E37b7lIw1QCUga+y5gVi5Psm4LgKHAO9I44vZ4BO13VseKlO982okJIaGYaAYo/GHD4ZERqn9QfsuclpGOQZaZ9fYohSFaDwJr4++6lHT1oz23Ky8Q4SJFdXbcnbeIZEk7M8mFUnHJGKHkBmFJsP9durMThS6l7slcHTMO2KwZtOOfZZa8cwcahhKgTwcp71ZEBfroMhYpxQvewn3t9nR8Cwtt5nJ/vR6HuTzzXvPuzPHFJDKh7GVILboDQ5JiTUADGPzPEpBcBPNC+h+UH+xiaNaWtN4wwPN3bnFLlW/iheO5/FM+k11Wh5rNYak/71mcALeTlwIxAf6ksr9twtNBZn0iKQaPXUMVYrmYCJZ0r9ectbVT3+tEtGHrAA3qd+JgmYY0+ItZgBzTcwvagsYCDMx5cp45kTzVVJZYD13bO1uE7WHqFkP9TiIEKzlx7qjtwOWifbnzwVYU6jdU="],
+  "nodes": {
+    "pc1": {
+      "index": "0",
+      "shortname": "pc1",
+      "longname": "clab-pert4-pc1",
+      "fqdn": "pc1.pert4.io",
+      "group": "",
+      "labdir": "/root/Perkuliahan/network-lab/Pert4/clab-pert4/pc1",
+      "kind": "linux",
+      "image": "alpine",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.2",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-b2edae4c3ee5",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/root/Perkuliahan/network-lab/Pert4/clab-pert4/pc1",
+        "clab-node-longname": "clab-pert4-pc1",
+        "clab-node-name": "pc1",
+        "clab-node-type": "",
+        "clab-owner": "root",
+        "clab-topo-file": "/root/Perkuliahan/network-lab/Pert4/sample.yml",
+        "containerlab": "pert4"
+      },
+      "port-bindings": [
+      ]
+    },
+    "r1": {
+      "index": "1",
+      "shortname": "r1",
+      "longname": "clab-pert4-r1",
+      "fqdn": "r1.pert4.io",
+      "group": "",
+      "labdir": "/root/Perkuliahan/network-lab/Pert4/clab-pert4/r1",
+      "kind": "linux",
+      "image": "frrouting/frr",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.3",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-b2edae4c3ee5",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/root/Perkuliahan/network-lab/Pert4/clab-pert4/r1",
+        "clab-node-longname": "clab-pert4-r1",
+        "clab-node-name": "r1",
+        "clab-node-type": "",
+        "clab-owner": "root",
+        "clab-topo-file": "/root/Perkuliahan/network-lab/Pert4/sample.yml",
+        "containerlab": "pert4"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "a": {
+        "node": "r1",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:2e:f6:67",
+        "peer": "z"
+      },
+      "z": {
+        "node": "pc1",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:11:ea:52",
+        "peer": "a"
+      }
+    }
+  ]
+}

@@ -1,0 +1,585 @@
+{
+  "name": "pert4",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "pert4-mgmt",
+        "bridge": "br-5f4125a16f42",
+        "ipv4-subnet": "10.10.10.0/24",
+        "ipv4-gw": "10.10.10.1",
+        "external-access": true
+      }
+    }
+  },
+  "ssh-pub-keys": ["ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCnJ+IbEcBFGTFG56FkMdgDvuO+eaSgqm+GfcK2UB1B8DtDgzJOEEJFBtLkmATf5Kg6/zDQqalMWOQZBiOvqLtpdKUHzPlGTU3CCBv/p/8wakH02vW/j1pPEMvmBYkFGAEOSf0VhONXemjCV2jiwMRkVtH0mJNtVfafG26C2vIZGs/hKfS+AAjdFUc4+UP2rQ79vzAyV0Bh8BFnGMaSEdgLbpU3jmSkioEen1TwphqiO6eSmsgoPD9EhvnANOiNlVj6sTbuBa9xGvbotAvjmYM3zyqwOzVaYzL4FmKnADCKsic0RZhXKnf7ojtoi+wYQMfa6g3CX00z7iKS1IJpVLNKcLfNfHxGG76IoJ31HkSGhKXI/rpICMxpaEAGvhNwAujABlYteVUu+zyybLwV9OfWoP45n1D7fY1kcfkIfKt8VtSr5n/fXec3StXj6izyjSOt98xa6TdOeNBCqxHIYjqWigmtCCJCw+kVmHRNH/jcHgLNwBcjOlfIrEhrFfI7TilMQhMVqlRsRMkcgg3szASGv7Mb1JQoKJ3s7saOAQ7L0icedK/rqajmr04lIT3Jnh47oomrVrYSAYzBtmQdJaxOpTq9wITFBIcgQRmBwTQLR5PkPIHHHL/rgAmO1PGAl7A+kuCp6fs4KgGIQxYwaTCMyjcuzeBKILN/lT91bAYaZw=="],
+  "nodes": {
+    "pc1": {
+      "index": "0",
+      "shortname": "pc1",
+      "longname": "clab-pert4-pc1",
+      "fqdn": "pc1.pert4.io",
+      "group": "",
+      "labdir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/pc1",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.5",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-5f4125a16f42",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/pc1",
+        "clab-node-longname": "clab-pert4-pc1",
+        "clab-node-name": "pc1",
+        "clab-node-type": "",
+        "clab-owner": "alexander",
+        "clab-topo-file": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/latihan.yml",
+        "containerlab": "pert4"
+      },
+      "port-bindings": [
+      ]
+    },
+    "pc2": {
+      "index": "1",
+      "shortname": "pc2",
+      "longname": "clab-pert4-pc2",
+      "fqdn": "pc2.pert4.io",
+      "group": "",
+      "labdir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/pc2",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.8",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-5f4125a16f42",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/pc2",
+        "clab-node-longname": "clab-pert4-pc2",
+        "clab-node-name": "pc2",
+        "clab-node-type": "",
+        "clab-owner": "alexander",
+        "clab-topo-file": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/latihan.yml",
+        "containerlab": "pert4"
+      },
+      "port-bindings": [
+      ]
+    },
+    "pc3": {
+      "index": "2",
+      "shortname": "pc3",
+      "longname": "clab-pert4-pc3",
+      "fqdn": "pc3.pert4.io",
+      "group": "",
+      "labdir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/pc3",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.2",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-5f4125a16f42",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/pc3",
+        "clab-node-longname": "clab-pert4-pc3",
+        "clab-node-name": "pc3",
+        "clab-node-type": "",
+        "clab-owner": "alexander",
+        "clab-topo-file": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/latihan.yml",
+        "containerlab": "pert4"
+      },
+      "port-bindings": [
+      ]
+    },
+    "pc4": {
+      "index": "3",
+      "shortname": "pc4",
+      "longname": "clab-pert4-pc4",
+      "fqdn": "pc4.pert4.io",
+      "group": "",
+      "labdir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/pc4",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.9",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-5f4125a16f42",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/pc4",
+        "clab-node-longname": "clab-pert4-pc4",
+        "clab-node-name": "pc4",
+        "clab-node-type": "",
+        "clab-owner": "alexander",
+        "clab-topo-file": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/latihan.yml",
+        "containerlab": "pert4"
+      },
+      "port-bindings": [
+      ]
+    },
+    "r1": {
+      "index": "4",
+      "shortname": "r1",
+      "longname": "clab-pert4-r1",
+      "fqdn": "r1.pert4.io",
+      "group": "",
+      "labdir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/r1",
+      "kind": "linux",
+      "image": "frrouting/frr",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.6",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-5f4125a16f42",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/r1",
+        "clab-node-longname": "clab-pert4-r1",
+        "clab-node-name": "r1",
+        "clab-node-type": "",
+        "clab-owner": "alexander",
+        "clab-topo-file": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/latihan.yml",
+        "containerlab": "pert4"
+      },
+      "port-bindings": [
+      ]
+    },
+    "r2": {
+      "index": "5",
+      "shortname": "r2",
+      "longname": "clab-pert4-r2",
+      "fqdn": "r2.pert4.io",
+      "group": "",
+      "labdir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/r2",
+      "kind": "linux",
+      "image": "frrouting/frr",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.10",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-5f4125a16f42",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/r2",
+        "clab-node-longname": "clab-pert4-r2",
+        "clab-node-name": "r2",
+        "clab-node-type": "",
+        "clab-owner": "alexander",
+        "clab-topo-file": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/latihan.yml",
+        "containerlab": "pert4"
+      },
+      "port-bindings": [
+      ]
+    },
+    "r3": {
+      "index": "6",
+      "shortname": "r3",
+      "longname": "clab-pert4-r3",
+      "fqdn": "r3.pert4.io",
+      "group": "",
+      "labdir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/r3",
+      "kind": "linux",
+      "image": "frrouting/frr",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.7",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-5f4125a16f42",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/r3",
+        "clab-node-longname": "clab-pert4-r3",
+        "clab-node-name": "r3",
+        "clab-node-type": "",
+        "clab-owner": "alexander",
+        "clab-topo-file": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/latihan.yml",
+        "containerlab": "pert4"
+      },
+      "port-bindings": [
+      ]
+    },
+    "r4": {
+      "index": "7",
+      "shortname": "r4",
+      "longname": "clab-pert4-r4",
+      "fqdn": "r4.pert4.io",
+      "group": "",
+      "labdir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/r4",
+      "kind": "linux",
+      "image": "frrouting/frr",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.3",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-5f4125a16f42",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/r4",
+        "clab-node-longname": "clab-pert4-r4",
+        "clab-node-name": "r4",
+        "clab-node-type": "",
+        "clab-owner": "alexander",
+        "clab-topo-file": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/latihan.yml",
+        "containerlab": "pert4"
+      },
+      "port-bindings": [
+      ]
+    },
+    "sw1": {
+      "index": "8",
+      "shortname": "sw1",
+      "longname": "clab-pert4-sw1",
+      "fqdn": "sw1.pert4.io",
+      "group": "",
+      "labdir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/sw1",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.12",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-5f4125a16f42",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/sw1",
+        "clab-node-longname": "clab-pert4-sw1",
+        "clab-node-name": "sw1",
+        "clab-node-type": "",
+        "clab-owner": "alexander",
+        "clab-topo-file": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/latihan.yml",
+        "containerlab": "pert4"
+      },
+      "port-bindings": [
+      ]
+    },
+    "sw2": {
+      "index": "9",
+      "shortname": "sw2",
+      "longname": "clab-pert4-sw2",
+      "fqdn": "sw2.pert4.io",
+      "group": "",
+      "labdir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/sw2",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.13",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-5f4125a16f42",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/sw2",
+        "clab-node-longname": "clab-pert4-sw2",
+        "clab-node-name": "sw2",
+        "clab-node-type": "",
+        "clab-owner": "alexander",
+        "clab-topo-file": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/latihan.yml",
+        "containerlab": "pert4"
+      },
+      "port-bindings": [
+      ]
+    },
+    "sw3": {
+      "index": "10",
+      "shortname": "sw3",
+      "longname": "clab-pert4-sw3",
+      "fqdn": "sw3.pert4.io",
+      "group": "",
+      "labdir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/sw3",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.11",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-5f4125a16f42",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/sw3",
+        "clab-node-longname": "clab-pert4-sw3",
+        "clab-node-name": "sw3",
+        "clab-node-type": "",
+        "clab-owner": "alexander",
+        "clab-topo-file": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/latihan.yml",
+        "containerlab": "pert4"
+      },
+      "port-bindings": [
+      ]
+    },
+    "sw4": {
+      "index": "11",
+      "shortname": "sw4",
+      "longname": "clab-pert4-sw4",
+      "fqdn": "sw4.pert4.io",
+      "group": "",
+      "labdir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/sw4",
+      "kind": "linux",
+      "image": "alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.4",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-5f4125a16f42",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/clab-pert4/sw4",
+        "clab-node-longname": "clab-pert4-sw4",
+        "clab-node-name": "sw4",
+        "clab-node-type": "",
+        "clab-owner": "alexander",
+        "clab-topo-file": "/home/alexander/Perkuliahan/Jaringan-Komputer/Pert4/Latihan/latihan.yml",
+        "containerlab": "pert4"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "r1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:55:13:94",
+          "peer": "z"
+        },
+        "z": {
+          "node": "sw1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:4b:69:a4",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "pc1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:ae:68:3a",
+          "peer": "z"
+        },
+        "z": {
+          "node": "sw1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:70:b9:63",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "r2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:18:6e:17",
+          "peer": "z"
+        },
+        "z": {
+          "node": "sw2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:b9:56:3b",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "pc2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:cb:c1:cc",
+          "peer": "z"
+        },
+        "z": {
+          "node": "sw2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:93:35:2e",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "r3",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:cc:92:29",
+          "peer": "z"
+        },
+        "z": {
+          "node": "sw3",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:be:f7:8f",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "pc3",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:07:9a:35",
+          "peer": "z"
+        },
+        "z": {
+          "node": "sw3",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:88:bb:5b",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "r4",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:ee:9a:1f",
+          "peer": "z"
+        },
+        "z": {
+          "node": "sw4",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:92:10:8f",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "pc4",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:03:54:f2",
+          "peer": "z"
+        },
+        "z": {
+          "node": "sw4",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:3c:36:31",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "r1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:c3:42:29",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:4c:cd:39",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "r2",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:08:5a:b6",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r3",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:83:84:ad",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "r3",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:e8:40:e5",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r4",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:f7:58:a1",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "r4",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:8a:c8:71",
+          "peer": "z"
+        },
+        "z": {
+          "node": "r1",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:b4:55:98",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}

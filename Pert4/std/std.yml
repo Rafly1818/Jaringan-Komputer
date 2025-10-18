@@ -1,0 +1,15 @@
+name: lab-basic
+mgmt:
+  network: cisco-mgmt
+
+topology:
+  nodes:
+    R1:
+      kind: linux
+      image: frrouting/frr
+    
+    R2:
+      kind: linux
+      image: frrouting/frr
+  links:
+    - endpoints: ["R1:eth1", "R2:eth1"]
